@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/packages/theme_sky/melos_theme_sky.iml" filepath="$PROJECT_DIR$/packages/theme_sky/melos_theme_sky.iml" />
+      <module fileurl="file://$PROJECT_DIR$/packages/theme_sky_annotation/melos_theme_sky_annotation.iml" filepath="$PROJECT_DIR$/packages/theme_sky_annotation/melos_theme_sky_annotation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/melos_theme_sky.iml" filepath="$PROJECT_DIR$/melos_theme_sky.iml" />
+    </modules>
+  </component>
+</project>
